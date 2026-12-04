@@ -1,6 +1,6 @@
 # twitter-websocket-client
 
-Minimal real-time Twitter/X client over WebSocket, in Node and Python: connect to the 1322 X stream with your API key and print each new tweet from the accounts on your tracked list, typically 150-250ms after it is posted. It is a Twitter streaming API alternative for people who need a real-time Twitter API for specific accounts without an X developer account. Maintained by the 1322 team; the consumer pattern is generic.
+Minimal real-time Twitter/X client over WebSocket, in Node and Python: connect to the 1322 X stream with your API key and print each new tweet from the accounts on your tracked list, 150-250ms after it is posted (measured daily). It is a Twitter streaming API alternative for people who need a real-time Twitter API for specific accounts without an X developer account. Maintained by the 1322 team; the consumer pattern is generic.
 
 - X quick start: https://1322.io/docs/x
 - Full event reference: https://1322.io/docs
